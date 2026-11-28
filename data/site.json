@@ -1,11 +1,11 @@
 {
   "name": "Dr. Kousik Kumar Dutta",
   "shortName": "Dr. Kousik",
-  "subtitle": "Computer Science Researcher | Open to Collaboration",
+  "subtitle": "Institute Postdoctoral Fellow, IIT Kharagpur | Open to Collaboration",
   "quote": "Bad luck is not for those who struggle, but for those who never struggle.",
   "email": "kousikkumar95@gmail.com",
-  "location": "Burdwan, India",
-  "bio": "I am a computer science researcher working on preference-aware routing, time-dependent road networks, and scalable graph algorithms. I completed my PhD defence in Computer Science and Engineering at IIT Ropar in September 2026, after doctoral work on constrained maximization of preferences on time-dependent road networks. My research combines algorithms and systems, with an evolving agenda in database systems, spatial and network data management, scalable computing, and graph query processing. I am interested in building research programmes that connect rigorous algorithm design with useful systems, and in teaching the foundations that help students reason about data, software, and computation. I am open to collaboration on graph algorithms, data systems, transportation networks, and related teaching or research initiatives.",
+  "location": "Kharagpur, West Bengal, India",
+  "bio": "I am a computer science researcher working on preference-aware routing, time-dependent road networks, and scalable graph algorithms. I completed my PhD defence in Computer Science and Engineering at IIT Ropar in September 2026, after doctoral work on constrained maximization of preferences on time-dependent road networks. I am currently an Institute Postdoctoral Fellow in the Department of Computer Science and Engineering at IIT Kharagpur. My research combines algorithms and systems, with an evolving agenda in database systems, spatial and network data management, scalable computing, and graph query processing. I am interested in building research programmes that connect rigorous algorithm design with useful systems, and in teaching the foundations that help students reason about data, software, and computation. I am open to collaboration on graph algorithms, data systems, transportation networks, and related teaching or research initiatives.",
   "dissertation": "Constrained Maximization of Preferences on Time-Dependent Road Networks",
   "advisors": ["Dr. Venkata M. V. Gunturi", "Dr. T. V. Kalyan"],
   "profiles": [
@@ -22,6 +22,7 @@
     {"title":"GPU-Accelerated Graph Analytics and Query Processing","short":"Parallel and hardware-accelerated approaches for large-scale graph workloads, with attention to irregular computation, data movement, and path-query execution.","description":"Exploring parallel and hardware-accelerated approaches for large-scale graph workloads, particularly the challenges of irregular computation, data movement, and scalable path-query execution.","keywords":["GPU computing","Graph analytics","Parallel systems"]}
   ],
   "news": [
+    {"date":"November 2026","text":"Joined the Department of Computer Science and Engineering at IIT Kharagpur as an Institute Postdoctoral Fellow."},
     {"date":"16 September 2026","text":"Successfully completed the PhD defence in Computer Science and Engineering at IIT Ropar."},
     {"date":"June 2026","text":"Received the IEEE Technical Committee on Data Engineering Student Grant for MDM 2026."},
     {"date":"23 May 2026","text":"Published a GeoInformatica article on constrained maximization of preferences in large time-dependent graphs."},
